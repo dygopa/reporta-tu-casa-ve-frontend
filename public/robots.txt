@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /citizen/login
+Disallow: /citizen/dashboard
+Disallow: /citizen/register
+Disallow: /citizen/properties/
+Disallow: /auditor/
+Disallow: /admin/
+Disallow: /properties/

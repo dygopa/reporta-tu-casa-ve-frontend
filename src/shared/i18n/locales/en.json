@@ -1,0 +1,303 @@
+{
+  "common": {
+    "appName": "Reporta Tu Hogar VEZ",
+    "appNameAuditor": "Reporta Tu Hogar VEZ Auditor",
+    "brandCitizen": "Report Your Home VEZ",
+    "loading": "Loading…",
+    "retry": "Retry",
+    "retryLoad": "Retry loading",
+    "logout": "Sign out",
+    "close": "Close panel",
+    "language": "Language",
+    "languageEs": "Español",
+    "languageEn": "English",
+    "updating": "Updating statuses…",
+    "notes": "Notes",
+    "updated": "Updated: status {{status}}",
+    "buildingDetail": "Building / detail",
+    "owner": "Owner",
+    "address": "Address",
+    "status": "Status",
+    "action": "Action",
+    "evaluate": "Evaluate",
+    "evidence": "Evidence",
+    "coordinates": "Coordinates: {{lat}}, {{lng}}",
+    "noLocationSelected": "No location selected. Centered on Caracas.",
+    "continue": "Continue",
+    "back": "Back",
+    "stepOf": "Step {{current}} of {{total}}: {{label}}",
+    "separator": "·",
+    "creditFooter": "Built by a Venezuelan for Venezuelans",
+    "notAvailable": "—"
+  },
+  "nav": {
+    "myProperties": "My properties",
+    "register": "Register",
+    "inspections": "Inspections",
+    "profile": "Profile"
+  },
+  "auth": {
+    "citizen": {
+      "badge": "Report Your Home VEZ",
+      "title": "Emergency access",
+      "subtitle": "Enter your national ID or phone. If you already have an account, you will get in instantly.",
+      "fullName": "Full name",
+      "fullNamePlaceholder": "Maria Gonzalez",
+      "nationalId": "National ID",
+      "nationalIdPlaceholder": "V-12345678",
+      "nationalIdDigitsPlaceholder": "12345678",
+      "phone": "Phone",
+      "phonePlaceholder": "04121234567",
+      "submit": "Access my properties",
+      "submitting": "Verifying identity…",
+      "identifier": "National ID or phone",
+      "identifierPlaceholder": "12345678 or 04121234567",
+      "identifierHint": "Numbers only: ID without V- prefix, or phone with area code.",
+      "identifierRequired": "Enter your national ID or phone to continue.",
+      "identifierInvalid": "Use 6–9 ID digits or a valid Venezuelan phone number.",
+      "continue": "Continue",
+      "identifying": "Verifying…",
+      "registerTitle": "Complete your registration",
+      "registerSubtitle": "We could not find an account with that identifier. Fill in the remaining details to create your access.",
+      "createAccount": "Create access",
+      "backToIdentify": "Back",
+      "confirmedPhone": "Confirmed phone: {{value}}",
+      "confirmedNationalId": "Confirmed ID: {{value}}"
+    },
+    "auditor": {
+      "badge": "Auditor panel",
+      "title": "Authorized access",
+      "subtitle": "Verified NGO, engineering, or civil protection personnel only.",
+      "email": "Institutional email",
+      "password": "Password",
+      "submit": "Enter panel"
+    }
+  },
+  "property": {
+    "dashboard": {
+      "title": "My properties",
+      "subtitle": "Real-time tracking of review status.",
+      "newProperty": "New property",
+      "empty": "You have not registered any properties yet."
+    },
+    "register": {
+      "title": "Register affected property",
+      "subtitle": "Complete all fields. {{total}} mandatory evidence items required ({{damage}} damage + {{residency}} residency).",
+      "writtenAddress": "Written address",
+      "buildingApartment": "Building / Apartment",
+      "legalOwner": "Legal owner name",
+      "damageLevel": "Damage level",
+      "submit": "Register property",
+      "submitting": "Submitting report…",
+      "draftRestored": "We restored your saved draft. Images must be attached again.",
+      "draftSaved": "Draft saved automatically",
+      "continue": "Continue",
+      "back": "Back",
+      "submitFinal": "Submit registration"
+    },
+    "steps": {
+      "registration": {
+        "title": "Registration",
+        "subtitle": "Basic property details"
+      },
+      "location": {
+        "title": "Location",
+        "subtitle": "Mark the exact point on the map"
+      },
+      "evidence": {
+        "title": "Evidence",
+        "subtitle": "Damage photos and proof documents"
+      },
+      "validation": {
+        "title": "Validation",
+        "subtitle": "Review and confirm submission"
+      }
+    },
+    "review": {
+      "title": "Report summary",
+      "subtitle": "Verify all information is correct before submitting.",
+      "address": "Address",
+      "building": "Building / apartment",
+      "owner": "Legal owner",
+      "damageLevel": "Damage level",
+      "locationSet": "Location recorded",
+      "locationMissing": "Location pending",
+      "damagePhotos": "Damage photos",
+      "residencyPhotos": "Proof of residency"
+    },
+    "damageLevel": {
+      "TOTAL_LOSS": "Total loss",
+      "SEVERE_STRUCTURAL": "Severe structural damage",
+      "LIGHT_DAMAGE": "Light damage"
+    },
+    "location": {
+      "title": "Exact location",
+      "subtitle": "Mark the point on the map or use your GPS.",
+      "useGps": "Use GPS location",
+      "locating": "Getting GPS…"
+    },
+    "evidence": {
+      "damageLabel": "Damage evidence",
+      "damageDescription": "Minimum {{count}} damage photos.",
+      "residencyLabel": "Proof of residency",
+      "residencyDescription": "Utility bill, lease, or document proving residency.",
+      "limitReached": "Limit reached",
+      "tapOrDrag": "Tap or drag images here",
+      "countProgress": "{{current}}/{{max}} · {{remaining}}",
+      "requirementMet": "Requirement met",
+      "missing": "{{count}} missing",
+      "removeImage": "Remove image {{index}}",
+      "previewAlt": "Evidence {{index}}",
+      "expandImage": "View enlarged evidence {{index}}",
+      "previewModalTitle": "Evidence preview",
+      "invalidType": "Only JPG, PNG, or WebP images are allowed."
+    },
+    "validation": {
+      "writtenAddressRequired": "Written address is required.",
+      "buildingRequired": "Enter building or apartment.",
+      "ownerRequired": "Enter the legal owner name.",
+      "locationRequired": "Select the exact location on the map.",
+      "damageImagesMin": "Minimum {{count}} damage photos.",
+      "residencyMin": "Attach at least 1 proof of residency."
+    },
+    "gps": {
+      "unsupported": "Your device does not support geolocation.",
+      "failed": "Could not get your location. Select it manually."
+    },
+    "detail": {
+      "backToList": "Back to my properties",
+      "backToDetail": "Back to detail",
+      "loadError": "Could not load property details.",
+      "editableHint": "You can update or delete this report while it is still pending.",
+      "lockedHint": "This report is under review or has been evaluated. It cannot be modified or deleted.",
+      "update": "Update",
+      "delete": "Delete",
+      "deleteConfirm": "Permanently delete this report?",
+      "editTitle": "Update property",
+      "editSubtitle": "Edit details while the report remains pending.",
+      "saveChanges": "Save changes"
+    }
+  },
+  "propertyStatus": {
+    "UNDER_REVIEW": "Pending",
+    "ASSIGNED_TO_INSPECTOR": "Under review",
+    "VERIFIED_GENUINE": "Verified",
+    "REJECTED_FRAUD": "Rejected"
+  },
+  "auditor": {
+    "dashboard": {
+      "title": "Global inspection panel",
+      "subtitle": "Properties under review or assigned to inspectors."
+    },
+    "evaluation": {
+      "title": "Audit evaluation",
+      "notesLabel": "Inspection notes",
+      "notesMinHint": "Notes must be at least 10 characters.",
+      "verify": "Verify genuine",
+      "reject": "Reject fraud",
+      "selectProperty": "Select a property from the list to evaluate it.",
+      "citizenContact": "Citizen contact",
+      "contactUnavailable": "Contact information is not available for this report."
+    },
+    "metrics": {
+      "pending": "Pending to process",
+      "fraudRejected": "Rejected for fraud",
+      "zoneChartTitle": "Most affected zones",
+      "zoneChartSubtitle": "Breakdown by severity of reported damage per community or area.",
+      "zoneChartEmpty": "Not enough data to display zone analytics yet."
+    },
+    "map": {
+      "selectedTitle": "Selected property location",
+      "emptyHint": "The map will appear here when you select a case to evaluate."
+    },
+    "profile": {
+      "title": "Auditor profile",
+      "organization": "Organization",
+      "role": "Auditor role",
+      "fullName": "Full name (optional)",
+      "save": "Save profile",
+      "saving": "Saving…"
+    },
+    "roles": {
+      "ONG": "NGO / association",
+      "CIVIL_PROTECTION": "Civil protection",
+      "PRIVATE_BUILDER": "Private builder",
+      "INDEPENDENT_ENGINEER": "Independent engineer"
+    }
+  },
+  "admin": {
+    "layout": {
+      "title": "Administration panel"
+    },
+    "login": {
+      "badge": "Administrator access",
+      "title": "Master console",
+      "subtitle": "Only authorized platform staff may access this area.",
+      "email": "Admin email",
+      "password": "Password",
+      "submit": "Enter dashboard"
+    },
+    "dashboard": {
+      "title": "Administration dashboard",
+      "subtitle": "System metrics, auditor management, and impact map."
+    },
+    "metrics": {
+      "registeredProperties": "Registered properties",
+      "activeAuditors": "Active auditors",
+      "inactiveHint": "{{count}} inactive",
+      "criticalAlerts": "Critical alerts",
+      "damageBreakdown": "Reports by damage level",
+      "totalLoadedTitle": "Total properties loaded",
+      "totalLoadedSubtitle": "All reports registered in the system to date."
+    },
+    "auditors": {
+      "title": "Auditor management",
+      "subtitle": "Create accounts and control access to the inspection panel.",
+      "createButton": "Create auditor account",
+      "createTitle": "New auditor account",
+      "createSubmit": "Register auditor",
+      "fullName": "Full name",
+      "email": "Institutional email",
+      "temporaryPassword": "Temporary password",
+      "passwordHint": "Minimum 8 characters. The auditor should change it on first login.",
+      "organization": "Organization",
+      "active": "Active",
+      "inactive": "Inactive",
+      "enable": "Enable",
+      "disable": "Disable",
+      "empty": "No auditors registered yet."
+    },
+    "map": {
+      "title": "Most impacted areas",
+      "subtitle": "All registered properties, color-coded by damage severity.",
+      "loadError": "Could not load the impact map.",
+      "empty": "No properties with valid coordinates yet.",
+      "pointsCount": "{{count}} points"
+    }
+  },
+  "seo": {
+    "platformTitle": "Reporta Tu Hogar Venezuela",
+    "platformTagline": "Independent citizen platform to report, map and assess structural damage, cracks and housing risks in Venezuela.",
+    "howItWorksTitle": "How it works",
+    "howItWorksText": "Register your home, document structural damage with photo evidence, and allow verified auditors to assess housing risk transparently.",
+    "citizenLoginTitle": "Citizen access | Reporta Tu Hogar Venezuela",
+    "citizenLoginDescription": "Sign in with your national ID or phone to report structural damage to your home and track your case in Venezuela.",
+    "citizenRegisterTitle": "Create citizen account | Reporta Tu Hogar Venezuela",
+    "citizenRegisterDescription": "Complete registration to report structural damage, cracks and home inspections on Venezuela's citizen platform.",
+    "registerPropertyTitle": "Register affected property | Reporta Tu Hogar Venezuela",
+    "registerPropertyDescription": "Secure form to document structural damage and risks in residential buildings in Venezuela.",
+    "propertyDetailTitle": "Property detail: {{address}} | Reporta Tu Hogar Venezuela",
+    "propertyDetailDescription": "View review status and structural damage evidence reported for your home.",
+    "auditorLoginTitle": "Auditor access | Reporta Tu Hogar Venezuela",
+    "auditorLoginDescription": "Inspection panel for verified NGO, engineering and civil protection auditors.",
+    "adminLoginTitle": "Administration | Reporta Tu Hogar Venezuela",
+    "adminLoginDescription": "Administration console for the structural damage reporting platform.",
+    "privateArea": "Private area"
+  },
+  "errors": {
+    "sessionExpired": "Your session expired. Please sign in again.",
+    "sessionExpiredInactivity": "Your session has expired due to inactivity. Please sign in again.",
+    "locationRequired": "Select the exact location on the map.",
+    "generic": "An unexpected error occurred. Please try again."
+  }
+}

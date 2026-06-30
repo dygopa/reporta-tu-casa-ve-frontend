@@ -1,0 +1,303 @@
+{
+  "common": {
+    "appName": "Reporta Tu Hogar VEZ",
+    "appNameAuditor": "Reporta Tu Hogar VEZ Auditor",
+    "brandCitizen": "Reporta Tu Hogar VEZ",
+    "loading": "Cargando…",
+    "retry": "Reintentar",
+    "retryLoad": "Reintentar carga",
+    "logout": "Salir",
+    "close": "Cerrar panel",
+    "language": "Idioma",
+    "languageEs": "Español",
+    "languageEn": "English",
+    "updating": "Actualizando estados…",
+    "notes": "Notas",
+    "updated": "Actualizado: estado {{status}}",
+    "buildingDetail": "Edificio / detalle",
+    "owner": "Propietario",
+    "address": "Dirección",
+    "status": "Estado",
+    "action": "Acción",
+    "evaluate": "Evaluar",
+    "evidence": "Evidencia",
+    "coordinates": "Coordenadas: {{lat}}, {{lng}}",
+    "noLocationSelected": "Sin ubicación seleccionada. Centrado en Caracas.",
+    "continue": "Continuar",
+    "back": "Atrás",
+    "stepOf": "Paso {{current}} de {{total}}: {{label}}",
+    "separator": "·",
+    "creditFooter": "Desarrollado por un venezolano para Venezolanos",
+    "notAvailable": "—"
+  },
+  "nav": {
+    "myProperties": "Mis propiedades",
+    "register": "Registrar",
+    "inspections": "Inspecciones",
+    "profile": "Perfil"
+  },
+  "auth": {
+    "citizen": {
+      "badge": "Reporta Tu Hogar VEZ",
+      "title": "Acceso de emergencia",
+      "subtitle": "Ingresa tu cédula o teléfono. Si ya tienes cuenta, entrarás al instante.",
+      "fullName": "Nombre completo",
+      "fullNamePlaceholder": "María González",
+      "nationalId": "Cédula de identidad",
+      "nationalIdPlaceholder": "V-12345678",
+      "nationalIdDigitsPlaceholder": "12345678",
+      "phone": "Teléfono",
+      "phonePlaceholder": "04121234567",
+      "submit": "Acceder a mis propiedades",
+      "submitting": "Verificando identidad…",
+      "identifier": "Cédula o teléfono",
+      "identifierPlaceholder": "12345678 o 04121234567",
+      "identifierHint": "Solo números: cédula sin V- o teléfono con código de área.",
+      "identifierRequired": "Ingresa tu cédula o teléfono para continuar.",
+      "identifierInvalid": "Usa entre 6 y 9 dígitos de cédula o un teléfono venezolano válido.",
+      "continue": "Continuar",
+      "identifying": "Verificando…",
+      "registerTitle": "Completa tu registro",
+      "registerSubtitle": "No encontramos una cuenta con ese dato. Completa la información restante para crear tu acceso.",
+      "createAccount": "Crear acceso",
+      "backToIdentify": "Volver",
+      "confirmedPhone": "Teléfono confirmado: {{value}}",
+      "confirmedNationalId": "Cédula confirmada: {{value}}"
+    },
+    "auditor": {
+      "badge": "Panel auditor",
+      "title": "Acceso autorizado",
+      "subtitle": "Solo personal verificado de ONGs, ingeniería o protección civil.",
+      "email": "Correo institucional",
+      "password": "Contraseña",
+      "submit": "Entrar al panel"
+    }
+  },
+  "property": {
+    "dashboard": {
+      "title": "Mis propiedades",
+      "subtitle": "Seguimiento en tiempo real del estado de revisión.",
+      "newProperty": "Nueva propiedad",
+      "empty": "Aún no has registrado propiedades."
+    },
+    "register": {
+      "title": "Registrar propiedad afectada",
+      "subtitle": "Completa todos los campos. Se requieren {{total}} evidencias obligatorias ({{damage}} de daños + {{residency}} de residencia).",
+      "writtenAddress": "Dirección escrita",
+      "buildingApartment": "Edificio / Apartamento",
+      "legalOwner": "Nombre del propietario legal",
+      "damageLevel": "Nivel de daño",
+      "submit": "Registrar propiedad",
+      "submitting": "Enviando reporte…",
+      "draftRestored": "Recuperamos tu borrador guardado. Las imágenes deben volver a adjuntarse.",
+      "draftSaved": "Borrador guardado automáticamente",
+      "continue": "Continuar",
+      "back": "Atrás",
+      "submitFinal": "Enviar registro"
+    },
+    "steps": {
+      "registration": {
+        "title": "Registro",
+        "subtitle": "Datos básicos de la propiedad"
+      },
+      "location": {
+        "title": "Ubicación",
+        "subtitle": "Marca el punto exacto en el mapa"
+      },
+      "evidence": {
+        "title": "Evidencia",
+        "subtitle": "Fotos de daños y comprobantes"
+      },
+      "validation": {
+        "title": "Validación",
+        "subtitle": "Revisa y confirma el envío"
+      }
+    },
+    "review": {
+      "title": "Resumen del reporte",
+      "subtitle": "Verifica que toda la información sea correcta antes de enviar.",
+      "address": "Dirección",
+      "building": "Edificio / apartamento",
+      "owner": "Propietario legal",
+      "damageLevel": "Nivel de daño",
+      "locationSet": "Ubicación registrada",
+      "locationMissing": "Ubicación pendiente",
+      "damagePhotos": "Fotos de daños",
+      "residencyPhotos": "Comprobantes de residencia"
+    },
+    "damageLevel": {
+      "TOTAL_LOSS": "Pérdida total",
+      "SEVERE_STRUCTURAL": "Daño estructural severo",
+      "LIGHT_DAMAGE": "Daño leve"
+    },
+    "location": {
+      "title": "Ubicación exacta",
+      "subtitle": "Marca el punto en el mapa o usa tu GPS.",
+      "useGps": "Usar ubicación GPS",
+      "locating": "Obteniendo GPS…"
+    },
+    "evidence": {
+      "damageLabel": "Evidencia de daños",
+      "damageDescription": "Mínimo {{count}} fotos del daño.",
+      "residencyLabel": "Comprobante de residencia",
+      "residencyDescription": "Recibo de servicio, contrato o documento que pruebe residencia.",
+      "limitReached": "Límite alcanzado",
+      "tapOrDrag": "Toca o arrastra imágenes aquí",
+      "countProgress": "{{current}}/{{max}} · {{remaining}}",
+      "requirementMet": "Requisito cumplido",
+      "missing": "Faltan {{count}}",
+      "removeImage": "Eliminar imagen {{index}}",
+      "previewAlt": "Evidencia {{index}}",
+      "expandImage": "Ver evidencia {{index}} ampliada",
+      "previewModalTitle": "Vista ampliada de evidencia",
+      "invalidType": "Solo se permiten imágenes JPG, PNG o WebP."
+    },
+    "validation": {
+      "writtenAddressRequired": "La dirección escrita es obligatoria.",
+      "buildingRequired": "Indica edificio o apartamento.",
+      "ownerRequired": "Indica el nombre del propietario legal.",
+      "locationRequired": "Selecciona la ubicación exacta en el mapa.",
+      "damageImagesMin": "Mínimo {{count}} fotos de daños.",
+      "residencyMin": "Adjunta al menos 1 comprobante de residencia."
+    },
+    "gps": {
+      "unsupported": "Tu dispositivo no soporta geolocalización.",
+      "failed": "No se pudo obtener tu ubicación. Selecciónala manualmente."
+    },
+    "detail": {
+      "backToList": "Volver a mis propiedades",
+      "backToDetail": "Volver al detalle",
+      "loadError": "No se pudo cargar el detalle de la propiedad.",
+      "editableHint": "Puedes actualizar o eliminar este reporte mientras esté pendiente.",
+      "lockedHint": "Este reporte ya está en revisión o fue evaluado. No puede modificarse ni eliminarse.",
+      "update": "Actualizar",
+      "delete": "Eliminar",
+      "deleteConfirm": "¿Eliminar este reporte de forma permanente?",
+      "editTitle": "Actualizar propiedad",
+      "editSubtitle": "Modifica los datos mientras el reporte siga pendiente.",
+      "saveChanges": "Guardar cambios"
+    }
+  },
+  "propertyStatus": {
+    "UNDER_REVIEW": "Pendiente",
+    "ASSIGNED_TO_INSPECTOR": "En proceso de revisión",
+    "VERIFIED_GENUINE": "Verificado",
+    "REJECTED_FRAUD": "Rechazado"
+  },
+  "auditor": {
+    "dashboard": {
+      "title": "Panel global de inspección",
+      "subtitle": "Propiedades en revisión o asignadas a inspectores."
+    },
+    "evaluation": {
+      "title": "Evaluación de auditoría",
+      "notesLabel": "Notas de inspección",
+      "notesMinHint": "Mínimo 10 caracteres en las notas.",
+      "verify": "Verificar genuino",
+      "reject": "Rechazar fraude",
+      "selectProperty": "Selecciona una propiedad de la lista para evaluarla.",
+      "citizenContact": "Contacto del ciudadano",
+      "contactUnavailable": "No hay datos de contacto disponibles para este reporte."
+    },
+    "metrics": {
+      "pending": "Pendientes por procesar",
+      "fraudRejected": "Rechazadas por fraude",
+      "zoneChartTitle": "Zonas más afectadas",
+      "zoneChartSubtitle": "Desglose por gravedad del daño reportado en cada comunidad o zona.",
+      "zoneChartEmpty": "Aún no hay suficientes datos para mostrar analítica por zonas."
+    },
+    "map": {
+      "selectedTitle": "Ubicación de la propiedad seleccionada",
+      "emptyHint": "El mapa aparecerá aquí cuando selecciones un caso para evaluar."
+    },
+    "profile": {
+      "title": "Perfil de auditor",
+      "organization": "Organización",
+      "role": "Rol de auditor",
+      "fullName": "Nombre completo (opcional)",
+      "save": "Guardar perfil",
+      "saving": "Guardando…"
+    },
+    "roles": {
+      "ONG": "ONG / asociación",
+      "CIVIL_PROTECTION": "Protección civil",
+      "PRIVATE_BUILDER": "Constructora privada",
+      "INDEPENDENT_ENGINEER": "Ingeniero independiente"
+    }
+  },
+  "admin": {
+    "layout": {
+      "title": "Panel de administración"
+    },
+    "login": {
+      "badge": "Acceso administrador",
+      "title": "Consola maestra",
+      "subtitle": "Solo personal autorizado de la plataforma puede acceder.",
+      "email": "Correo administrativo",
+      "password": "Contraseña",
+      "submit": "Entrar al panel"
+    },
+    "dashboard": {
+      "title": "Dashboard de administración",
+      "subtitle": "Métricas del sistema, gestión de auditores y mapa de afectación."
+    },
+    "metrics": {
+      "registeredProperties": "Propiedades registradas",
+      "activeAuditors": "Auditores activos",
+      "inactiveHint": "{{count}} inactivos",
+      "criticalAlerts": "Alertas críticas",
+      "damageBreakdown": "Reportes por nivel de daño",
+      "totalLoadedTitle": "Total de propiedades cargadas",
+      "totalLoadedSubtitle": "Todos los reportes registrados en el sistema hasta la fecha."
+    },
+    "auditors": {
+      "title": "Gestión de auditores",
+      "subtitle": "Crea cuentas y controla el acceso al panel de inspección.",
+      "createButton": "Crear cuenta de auditor",
+      "createTitle": "Nueva cuenta de auditor",
+      "createSubmit": "Registrar auditor",
+      "fullName": "Nombre completo",
+      "email": "Correo institucional",
+      "temporaryPassword": "Contraseña temporal",
+      "passwordHint": "Mínimo 8 caracteres. El auditor deberá cambiarla en su primer acceso.",
+      "organization": "Organización",
+      "active": "Activo",
+      "inactive": "Inactivo",
+      "enable": "Habilitar",
+      "disable": "Deshabilitar",
+      "empty": "No hay auditores registrados todavía."
+    },
+    "map": {
+      "title": "Zonas más impactadas",
+      "subtitle": "Todas las propiedades registradas, con color según gravedad del daño.",
+      "loadError": "No se pudo cargar el mapa de afectación.",
+      "empty": "Aún no hay propiedades con coordenadas válidas.",
+      "pointsCount": "{{count}} puntos"
+    }
+  },
+  "seo": {
+    "platformTitle": "Reporta Tu Hogar Venezuela",
+    "platformTagline": "Plataforma ciudadana independiente para reportar, mapear y evaluar daños estructurales, grietas y riesgos en viviendas en Venezuela.",
+    "howItWorksTitle": "¿Cómo funciona?",
+    "howItWorksText": "Registra tu vivienda, documenta el daño estructural con evidencia fotográfica y permite que auditores verificados evalúen el riesgo habitacional de forma transparente.",
+    "citizenLoginTitle": "Acceso ciudadano | Reporta Tu Hogar Venezuela",
+    "citizenLoginDescription": "Ingresa con tu cédula o teléfono para reportar daños estructurales en tu vivienda y dar seguimiento a tu caso en Venezuela.",
+    "citizenRegisterTitle": "Crear cuenta ciudadana | Reporta Tu Hogar Venezuela",
+    "citizenRegisterDescription": "Completa tu registro para reportar daños estructurales, grietas e inspección de viviendas en la plataforma ciudadana de Venezuela.",
+    "registerPropertyTitle": "Registrar propiedad afectada | Reporta Tu Hogar Venezuela",
+    "registerPropertyDescription": "Formulario seguro para documentar daños estructurales y riesgos en viviendas residenciales en Venezuela.",
+    "propertyDetailTitle": "Detalle de propiedad: {{address}} | Reporta Tu Hogar Venezuela",
+    "propertyDetailDescription": "Consulta el estado de revisión y la evidencia de daños estructurales reportada en tu vivienda.",
+    "auditorLoginTitle": "Acceso auditores | Reporta Tu Hogar Venezuela",
+    "auditorLoginDescription": "Panel de inspección para auditores verificados de ONGs, ingeniería y protección civil.",
+    "adminLoginTitle": "Administración | Reporta Tu Hogar Venezuela",
+    "adminLoginDescription": "Consola de administración de la plataforma de reporte de daños estructurales.",
+    "privateArea": "Área privada"
+  },
+  "errors": {
+    "sessionExpired": "Tu sesión expiró. Vuelve a ingresar.",
+    "sessionExpiredInactivity": "Su sesión ha expirado por inactividad. Por favor, ingrese nuevamente.",
+    "locationRequired": "Selecciona la ubicación exacta en el mapa.",
+    "generic": "Ocurrió un error inesperado. Intenta de nuevo."
+  }
+}
